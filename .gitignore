@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Outputs
+outputs/
+
+# Environment
+.venv/
+env/
+
+# JetBrains IDE settings
+.idea/
